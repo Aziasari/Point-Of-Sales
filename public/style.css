@@ -1,0 +1,18 @@
+/* Efek hover pada gambar */
+.img-thumbnail {
+    transition: transform 0.3s ease; /* Transisi yang mulus */
+}
+
+.img-thumbnail:hover {
+    transform: scale(1.6); /* Memperbesar gambar saat hover */
+}
+
+.no-underline-black {
+    color: black;
+    text-decoration: none;
+}
+
+tr.clickable-row:hover {
+    background-color: #e0e0e0;
+    cursor: pointer;
+}

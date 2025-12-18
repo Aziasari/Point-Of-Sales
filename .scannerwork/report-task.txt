@@ -1,0 +1,6 @@
+projectKey=Sistem_Point-of-Sales
+serverUrl=http://localhost:9000
+serverVersion=25.8.0.112029
+dashboardUrl=http://localhost:9000/dashboard?id=Sistem_Point-of-Sales
+ceTaskId=86db6d66-e346-40d5-ac3c-b3bd728a2edc
+ceTaskUrl=http://localhost:9000/api/ce/task?id=86db6d66-e346-40d5-ac3c-b3bd728a2edc
